@@ -1,0 +1,255 @@
+{
+  "results": [
+    {
+      "file": "photo/blue_cast.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "color_cast",
+          "severity": "minor",
+          "message": "strong blue cast; possible AWB error",
+          "measured": 0.352,
+          "limit": 0.2
+        }
+      ],
+      "seconds": 0.035
+    },
+    {
+      "file": "photo/good_01.jpg",
+      "kind": "photo",
+      "status": "pass",
+      "findings": [],
+      "seconds": 0.031
+    },
+    {
+      "file": "photo/good_02_portrait.jpg",
+      "kind": "photo",
+      "status": "pass",
+      "findings": [],
+      "seconds": 0.031
+    },
+    {
+      "file": "photo/invalid_orientation.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "exif_bad_orientation",
+          "severity": "major",
+          "message": "EXIF orientation out of range; viewers may show the photo sideways",
+          "measured": 9,
+          "limit": "1-8"
+        }
+      ],
+      "seconds": 0.031
+    },
+    {
+      "file": "photo/missing_exif.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "exif_missing_fields",
+          "severity": "major",
+          "message": "required EXIF fields missing",
+          "measured": [
+            "Make",
+            "Model",
+            "DateTimeOriginal",
+            "ExposureTime",
+            "FNumber",
+            "ISOSpeedRatings"
+          ],
+          "limit": [
+            "Make",
+            "Model",
+            "DateTimeOriginal",
+            "ExposureTime",
+            "FNumber",
+            "ISOSpeedRatings"
+          ]
+        }
+      ],
+      "seconds": 0.03
+    },
+    {
+      "file": "photo/out_of_focus.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "out_of_focus",
+          "severity": "major",
+          "message": "image is soft; possible AF miss",
+          "measured": 0.6,
+          "limit": 60.0
+        }
+      ],
+      "seconds": 0.03
+    },
+    {
+      "file": "photo/overexposed.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "overexposed",
+          "severity": "major",
+          "message": "highlight clipping above limit",
+          "measured": 0.563,
+          "limit": 0.05
+        }
+      ],
+      "seconds": 0.027
+    },
+    {
+      "file": "photo/truncated.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "decode_error",
+          "severity": "critical",
+          "message": "file does not decode: image file is truncated (17 bytes not processed)",
+          "measured": null,
+          "limit": null
+        }
+      ],
+      "seconds": 0.002
+    },
+    {
+      "file": "photo/wrong_resolution.jpg",
+      "kind": "photo",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "wrong_resolution",
+          "severity": "major",
+          "message": "resolution does not match capture spec",
+          "measured": "800x600",
+          "limit": "1600x1200"
+        }
+      ],
+      "seconds": 0.008
+    },
+    {
+      "file": "raw/dark_clean.dng",
+      "kind": "raw",
+      "status": "pass",
+      "findings": [],
+      "seconds": 0.02
+    },
+    {
+      "file": "raw/dark_hot_pixels.dng",
+      "kind": "raw",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "hot_pixels",
+          "severity": "major",
+          "message": "40 hot pixels in dark frame",
+          "measured": 40,
+          "limit": 5
+        }
+      ],
+      "seconds": 0.004
+    },
+    {
+      "file": "raw/scene_clean.dng",
+      "kind": "raw",
+      "status": "pass",
+      "findings": [],
+      "seconds": 0.003
+    },
+    {
+      "file": "raw/scene_clipped.dng",
+      "kind": "raw",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "raw_clipping",
+          "severity": "major",
+          "message": "RAW highlights clipped at white level",
+          "measured": 0.378,
+          "limit": 0.02
+        }
+      ],
+      "seconds": 0.003
+    },
+    {
+      "file": "video/black_frames.mp4",
+      "kind": "video",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "black_frames",
+          "severity": "critical",
+          "message": "6 black frame(s), first at frame 30",
+          "measured": 6,
+          "limit": 0
+        }
+      ],
+      "seconds": 0.339
+    },
+    {
+      "file": "video/dropped_frames.mp4",
+      "kind": "video",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "dropped_frames",
+          "severity": "critical",
+          "message": "10 frame(s) dropped; timestamp gap at 1.47s",
+          "measured": 10,
+          "limit": 0
+        }
+      ],
+      "seconds": 0.286
+    },
+    {
+      "file": "video/frozen.mp4",
+      "kind": "video",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "frozen_frames",
+          "severity": "critical",
+          "message": "20 identical frames starting at frame 40",
+          "measured": 20,
+          "limit": 3
+        }
+      ],
+      "seconds": 0.323
+    },
+    {
+      "file": "video/good.mp4",
+      "kind": "video",
+      "status": "pass",
+      "findings": [],
+      "seconds": 0.309
+    },
+    {
+      "file": "video/wrong_fps.mp4",
+      "kind": "video",
+      "status": "fail",
+      "findings": [
+        {
+          "id": "wrong_fps",
+          "severity": "major",
+          "message": "frame rate does not match recording mode",
+          "measured": 24.0,
+          "limit": 30.0
+        }
+      ],
+      "seconds": 0.318
+    }
+  ],
+  "scoring": {
+    "planted": 13,
+    "detected": 13,
+    "missed": [],
+    "false_alarms": [],
+    "detection_rate": 1.0
+  }
+}
