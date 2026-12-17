@@ -67,3 +67,7 @@ Then, in [Claude Code](https://claude.com/claude-code), from this folder:
 | `.claude/commands/` | Claude Code agent commands |
 | `CLAUDE.md` | Rules the agent follows (e.g. never loosen a threshold to make a test pass) |
 | `bugs/` | Bug reports filed by the triage agent |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
